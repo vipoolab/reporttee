@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reporttee Intelligence — Data Analytics & AI Solutions</title>
+  <meta name="description" content="Reporttee Intelligence is a specialized agency providing cutting-edge Data Analytics and AI solutions for businesses." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwindcss.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: '#00e5ff',
+            surface: '#0a0e17',
+            card: '#111827',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body { background: #0a0e17; }
+    .glow { text-shadow: 0 0 40px rgba(0, 229, 255, 0.3); }
+    .line-accent { background: linear-gradient(90deg, #00e5ff, transparent); height: 1px; }
+    .card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card-hover:hover { transform: translateY(-4px); box-shadow: 0 0 30px rgba(0, 229, 255, 0.08); }
+    .fade-in { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+    .hero-grid {
+      background-image:
+        linear-gradient(rgba(0,229,255,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,229,255,0.04) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+  </style>
+</head>
+<body class="font-sans text-gray-300 antialiased">
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
+      <a href="#hero" class="text-white font-bold text-xl tracking-tight">
+        <span class="text-brand">R</span>eporttee<span class="text-gray-500 font-light ml-1">Intelligence</span>
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-400">
+        <a href="#about" class="hover:text-brand transition-colors">About</a>
+        <a href="#services" class="hover:text-brand transition-colors">Services</a>
+        <a href="#why-us" class="hover:text-brand transition-colors">Why Us</a>
+        <a href="#contact" class="border border-brand/40 text-brand px-5 py-2 rounded hover:bg-brand/10 transition-colors">Contact</a>
+      </div>
+      <button id="mobile-toggle" class="md:hidden text-gray-400 hover:text-white" aria-label="Open menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-surface/95 backdrop-blur border-t border-white/5">
+      <div class="px-6 py-4 flex flex-col gap-4 text-sm font-medium text-gray-400">
+        <a href="#about" class="hover:text-brand transition-colors">About</a>
+        <a href="#services" class="hover:text-brand transition-colors">Services</a>
+        <a href="#why-us" class="hover:text-brand transition-colors">Why Us</a>
+        <a href="#contact" class="hover:text-brand transition-colors">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section id="hero" class="relative min-h-screen flex items-center hero-grid overflow-hidden">
+    <!-- Subtle radial glow -->
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-brand/5 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-6xl mx-auto px-6 py-32 md:py-0">
+      <p class="text-brand text-sm font-semibold tracking-widest uppercase mb-6">Data Analytics &middot; Artificial Intelligence</p>
+      <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-white leading-tight max-w-3xl glow">
+        Turn Raw Data Into<br />Strategic Advantage
+      </h1>
+      <p class="mt-6 text-lg md:text-xl text-gray-400 max-w-xl leading-relaxed">
+        We engineer intelligent systems that decode complexity, automate decisions, and accelerate growth &mdash; so you can lead with clarity.
+      </p>
+      <div class="mt-10 flex flex-wrap gap-4">
+        <a href="#contact" class="inline-flex items-center gap-2 bg-brand text-surface font-semibold px-8 py-3.5 rounded hover:brightness-110 transition-all">
+          Get Started
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+        </a>
+        <a href="#services" class="inline-flex items-center gap-2 border border-white/10 text-gray-300 font-medium px-8 py-3.5 rounded hover:border-brand/40 hover:text-white transition-all">
+          Explore Services
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section id="about" class="py-24 md:py-32">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="fade-in max-w-3xl">
+        <p class="text-brand text-sm font-semibold tracking-widest uppercase mb-4">Who We Are</p>
+        <h2 class="text-3xl md:text-4xl font-bold text-white leading-snug">
+          We Transform Information Into Intelligence
+        </h2>
+        <div class="line-accent w-16 mt-6 mb-8"></div>
+        <p class="text-gray-400 text-lg leading-relaxed">
+          Reporttee Intelligence is a specialized agency at the intersection of data science and artificial intelligence. We partner with forward-thinking organizations to unlock the full potential of their data &mdash; designing analytics ecosystems, building predictive models, and deploying AI-driven automation that delivers measurable business outcomes.
+        </p>
+        <p class="text-gray-400 text-lg leading-relaxed mt-4">
+          From raw datasets to real-time dashboards, from manual workflows to autonomous pipelines &mdash; we architect the systems that let you move faster, decide smarter, and scale with confidence.
+        </p>
+      </div>
+
+      <!-- Stats strip -->
+      <div class="fade-in grid grid-cols-2 md:grid-cols-4 gap-6 mt-16">
+        <div class="border border-white/5 rounded-lg p-6 text-center">
+          <p class="text-3xl font-bold text-white">50<span class="text-brand">+</span></p>
+          <p class="text-sm text-gray-500 mt-1">Projects Delivered</p>
+        </div>
+        <div class="border border-white/5 rounded-lg p-6 text-center">
+          <p class="text-3xl font-bold text-white">98<span class="text-brand">%</span></p>
+          <p class="text-sm text-gray-500 mt-1">Client Retention</p>
+        </div>
+        <div class="border border-white/5 rounded-lg p-6 text-center">
+          <p class="text-3xl font-bold text-white">3<span class="text-brand">x</span></p>
+          <p class="text-sm text-gray-500 mt-1">Avg. ROI Increase</p>
+        </div>
+        <div class="border border-white/5 rounded-lg p-6 text-center">
+          <p class="text-3xl font-bold text-white">24<span class="text-brand">/7</span></p>
+          <p class="text-sm text-gray-500 mt-1">System Monitoring</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SERVICES ==================== -->
+  <section id="services" class="py-24 md:py-32 bg-card/50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="fade-in text-center max-w-2xl mx-auto mb-16">
+        <p class="text-brand text-sm font-semibold tracking-widest uppercase mb-4">What We Do</p>
+        <h2 class="text-3xl md:text-4xl font-bold text-white">Our Core Services</h2>
+        <p class="text-gray-400 mt-4">End-to-end capabilities designed to move your business from data collection to competitive advantage.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Service 1 -->
+        <div class="fade-in card-hover bg-surface border border-white/5 rounded-xl p-8">
+          <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-brand/10 text-brand mb-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold text-white mb-3">Advanced Data Analytics & BI</h3>
+          <p class="text-gray-400 leading-relaxed">
+            We design interactive dashboards, build automated reporting pipelines, and uncover hidden patterns in your data. From descriptive to predictive analytics, we give decision-makers the clarity they need &mdash; delivered in real time.
+          </p>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="fade-in card-hover bg-surface border border-white/5 rounded-xl p-8">
+          <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-brand/10 text-brand mb-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.455 2.456L21.75 6l-1.036.259a3.375 3.375 0 00-2.455 2.456zM16.894 20.567L16.5 21.75l-.394-1.183a2.25 2.25 0 00-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 001.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 001.423 1.423l1.183.394-1.183.394a2.25 2.25 0 00-1.423 1.423z"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold text-white mb-3">Custom AI & Generative Models</h3>
+          <p class="text-gray-400 leading-relaxed">
+            We develop tailored machine learning models and generative AI applications purpose-built for your domain. From intelligent document processing to conversational agents, we bring AI from concept to production.
+          </p>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="fade-in card-hover bg-surface border border-white/5 rounded-xl p-8">
+          <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-brand/10 text-brand mb-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.25 6.375c0 2.278-3.694 4.125-8.25 4.125S3.75 8.653 3.75 6.375m16.5 0c0-2.278-3.694-4.125-8.25-4.125S3.75 4.097 3.75 6.375m16.5 0v11.25c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125V6.375m16.5 0v3.75m-16.5-3.75v3.75m16.5 0v3.75C20.25 16.153 16.556 18 12 18s-8.25-1.847-8.25-4.125v-3.75m16.5 0c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold text-white mb-3">Data Infrastructure & Engineering</h3>
+          <p class="text-gray-400 leading-relaxed">
+            We architect robust data pipelines, cloud-native warehouses, and scalable ETL systems that form the backbone of your analytics. Clean data in, actionable insight out &mdash; engineered for reliability at any scale.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== WHY US ==================== -->
+  <section id="why-us" class="py-24 md:py-32">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="fade-in text-center max-w-2xl mx-auto mb-16">
+        <p class="text-brand text-sm font-semibold tracking-widest uppercase mb-4">Our Edge</p>
+        <h2 class="text-3xl md:text-4xl font-bold text-white">Why Choose Reporttee Intelligence</h2>
+        <p class="text-gray-400 mt-4">We combine deep technical expertise with a relentless focus on business impact.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="fade-in border border-white/5 rounded-xl p-8">
+          <div class="text-brand text-2xl font-bold mb-3">01</div>
+          <h3 class="text-lg font-semibold text-white mb-2">Domain Expertise</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Our team brings deep knowledge across industries &mdash; finance, logistics, retail, and beyond. We speak your language before writing a single line of code.</p>
+        </div>
+        <div class="fade-in border border-white/5 rounded-xl p-8">
+          <div class="text-brand text-2xl font-bold mb-3">02</div>
+          <h3 class="text-lg font-semibold text-white mb-2">Precision Engineering</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Every model we build, every pipeline we deploy is rigorously tested and optimized. We don&rsquo;t ship prototypes &mdash; we deliver production-grade systems.</p>
+        </div>
+        <div class="fade-in border border-white/5 rounded-xl p-8">
+          <div class="text-brand text-2xl font-bold mb-3">03</div>
+          <h3 class="text-lg font-semibold text-white mb-2">Business-First Approach</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Technology is the means, not the end. Every solution is measured by the business value it creates &mdash; revenue gained, cost reduced, time saved.</p>
+        </div>
+        <div class="fade-in border border-white/5 rounded-xl p-8">
+          <div class="text-brand text-2xl font-bold mb-3">04</div>
+          <h3 class="text-lg font-semibold text-white mb-2">End-to-End Delivery</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">From strategy and architecture through development, deployment, and ongoing support &mdash; we own the full lifecycle so nothing falls between the cracks.</p>
+        </div>
+        <div class="fade-in border border-white/5 rounded-xl p-8">
+          <div class="text-brand text-2xl font-bold mb-3">05</div>
+          <h3 class="text-lg font-semibold text-white mb-2">Scalable Architecture</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Our solutions are designed to grow with you. Cloud-native, modular, and future-proof &mdash; ready for the demands of tomorrow, built today.</p>
+        </div>
+        <div class="fade-in border border-white/5 rounded-xl p-8">
+          <div class="text-brand text-2xl font-bold mb-3">06</div>
+          <h3 class="text-lg font-semibold text-white mb-2">Transparent Partnership</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">No black boxes. We keep you informed at every stage with clear documentation, regular updates, and full knowledge transfer upon delivery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT ==================== -->
+  <section id="contact" class="py-24 md:py-32 bg-card/50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="fade-in text-center max-w-2xl mx-auto mb-16">
+        <p class="text-brand text-sm font-semibold tracking-widest uppercase mb-4">Get In Touch</p>
+        <h2 class="text-3xl md:text-4xl font-bold text-white">Start Your Data Transformation</h2>
+        <p class="text-gray-400 mt-4">Tell us about your challenge. We&rsquo;ll show you what&rsquo;s possible.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-5 gap-12 lg:gap-16">
+        <!-- Form -->
+        <form class="fade-in lg:col-span-3 space-y-6" onsubmit="return handleSubmit(event)">
+          <div>
+            <label for="name" class="block text-sm font-medium text-gray-400 mb-2">Full Name</label>
+            <input type="text" id="name" name="name" required placeholder="John Doe"
+              class="w-full bg-surface border border-white/10 rounded-lg px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-brand/60 transition-colors" />
+          </div>
+          <div>
+            <label for="email" class="block text-sm font-medium text-gray-400 mb-2">Email Address</label>
+            <input type="email" id="email" name="email" required placeholder="john@company.com"
+              class="w-full bg-surface border border-white/10 rounded-lg px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-brand/60 transition-colors" />
+          </div>
+          <div>
+            <label for="message" class="block text-sm font-medium text-gray-400 mb-2">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Tell us about your project or challenge..."
+              class="w-full bg-surface border border-white/10 rounded-lg px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-brand/60 transition-colors resize-none"></textarea>
+          </div>
+          <button type="submit"
+            class="w-full sm:w-auto bg-brand text-surface font-semibold px-10 py-3.5 rounded hover:brightness-110 transition-all">
+            Send Message
+          </button>
+        </form>
+
+        <!-- Contact Info -->
+        <div class="fade-in lg:col-span-2 space-y-8">
+          <div>
+            <h3 class="text-white font-semibold mb-3">Our Office</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">
+              53/23 Petchkasem 60<br />
+              North Liabklong Road<br />
+              Nongkham Sub-District, Nongkham District<br />
+              Bangkok
+            </p>
+          </div>
+          <div>
+            <h3 class="text-white font-semibold mb-3">Phone</h3>
+            <a href="tel:+66657294755" class="text-gray-400 text-sm hover:text-brand transition-colors">
+              +66 65 729 4755
+            </a>
+          </div>
+          <div>
+            <h3 class="text-white font-semibold mb-3">Business Hours</h3>
+            <p class="text-gray-400 text-sm">Monday &ndash; Friday: 9:00 &ndash; 18:00</p>
+            <p class="text-gray-400 text-sm">Saturday &ndash; Sunday: Closed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="border-t border-white/5 py-8">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-500">
+      <p>&copy; 2026 Reporttee Intelligence. All rights reserved.</p>
+      <div class="flex gap-6">
+        <a href="#hero" class="hover:text-brand transition-colors">Home</a>
+        <a href="#services" class="hover:text-brand transition-colors">Services</a>
+        <a href="#contact" class="hover:text-brand transition-colors">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== SCRIPTS ==================== -->
+  <script>
+    // Mobile menu toggle
+    const toggle = document.getElementById('mobile-toggle');
+    const menu = document.getElementById('mobile-menu');
+    toggle.addEventListener('click', () => menu.classList.toggle('hidden'));
+    menu.querySelectorAll('a').forEach(link =>
+      link.addEventListener('click', () => menu.classList.add('hidden'))
+    );
+
+    // Navbar background on scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('bg-surface/90', window.scrollY > 40);
+      navbar.classList.toggle('backdrop-blur-lg', window.scrollY > 40);
+      navbar.classList.toggle('border-b', window.scrollY > 40);
+      navbar.classList.toggle('border-white/5', window.scrollY > 40);
+    });
+
+    // Scroll-triggered fade-in
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.15 }
+    );
+    document.querySelectorAll('.fade-in').forEach((el) => observer.observe(el));
+
+    // Form handler (placeholder)
+    function handleSubmit(e) {
+      e.preventDefault();
+      const btn = e.target.querySelector('button[type="submit"]');
+      btn.textContent = 'Message Sent!';
+      btn.disabled = true;
+      btn.classList.add('opacity-60');
+      setTimeout(() => {
+        btn.textContent = 'Send Message';
+        btn.disabled = false;
+        btn.classList.remove('opacity-60');
+        e.target.reset();
+      }, 3000);
+      return false;
+    }
+  </script>
+</body>
+</html>
